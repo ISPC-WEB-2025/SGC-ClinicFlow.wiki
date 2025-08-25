@@ -37,7 +37,7 @@ Objetivo: Planificación del Sprint 0 - Configuración inicial, documentación b
 
 ### Compromisos:
 
-- Mike: crear y asignar tareas en kanban
+- Mike: crear repo, asignar issues en kanban
 
 Todos:
   - Comunicación diaria por WhatsApp.
