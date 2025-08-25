@@ -1,4 +1,5 @@
 # 📋 Sprint 0: Configuración Inicial y Documentación (21/08/25 - 29/08/25)
+
 ## 🎯 Sprint Planning - Domingo 18/08/2025 (18:00 hs - Google Meet)
 Asistentes: Miguel Ángel Flores Meehan, Tomás Nicolas Nieto, Brenda Soledad Pogliano, Aylén Carolina Bartolino Luna, Virginia García
 
