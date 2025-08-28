@@ -8,6 +8,6 @@ Debido a este desarrollo, en nuestro repositorio se encuentran documentados tant
 
 ## En esta Wiki iremos dejando registro de:
 
--[Documentacion](Documentacion)
-- [Seremonias Scrum](Registro-de Ceremonias‐Sprint 0)
-- [Responsabilidades de Cada miembro] (Responsabilidades-de-cada-miembro)
+- [Ceremonias Scrum](Registro-de-Ceremonias‐Sprint 0) 
+- [Documentación](Documentación) 
+- [Integrantes del Equipo y Responsabilidades](Integrantes-del-Equipo-y-Responsabilidades)
