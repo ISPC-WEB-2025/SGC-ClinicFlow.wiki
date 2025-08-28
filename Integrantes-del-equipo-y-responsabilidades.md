@@ -3,19 +3,19 @@
 ### **Miguel Ángel Flores Meehan**:
  
    ##### Crear repositorio en la organización del equipo.
-   ### Instalar la última versión de WordPress en local con XAMPP. 
-   ### Crear un sitio con WordPress y probar la instalación de algún tema.
+   ##### Instalar la última versión de WordPress en local con XAMPP. 
+   ##### Crear un sitio con WordPress y probar la instalación de algún tema.
 
-## **Virginia García**:
+### **Virginia García**:
 
-   ### Crear sección de documentación en la wiki.
-   ### Instalar la última versión de WordPress en local con XAMPP. 
-   ### Crear un sitio con WordPress y probar la instalación de algún tema.
+   ##### Crear sección de documentación en la wiki.
+   ##### Instalar la última versión de WordPress en local con XAMPP. 
+   ##### Crear un sitio con WordPress y probar la instalación de algún tema.
 
-## **Tomás Nicolás Nieto**:
+### **Tomás Nicolás Nieto**:
 
-   ### Detallar las responsabilidades de cada miembro del equipo.
-   ### Instalar la última versión de WordPress en local con XAMPP. 
+   ##### Detallar las responsabilidades de cada miembro del equipo.
+   ##### Instalar la última versión de WordPress en local con XAMPP. 
    ### Crear un sitio con WordPress y probar la instalación de algún tema.
 
 ## **Brenda Soledad Pogliano**:
