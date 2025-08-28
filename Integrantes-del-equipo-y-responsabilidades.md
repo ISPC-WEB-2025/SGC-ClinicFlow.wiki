@@ -1,8 +1,8 @@
 # Les integrantes del equipo ClinicFlow somos:
 
-## **Miguel Ángel Flores Meehan**:
+### **Miguel Ángel Flores Meehan**:
  
-   ### Crear repositorio en la organización del equipo.
+   ##### Crear repositorio en la organización del equipo.
    ### Instalar la última versión de WordPress en local con XAMPP. 
    ### Crear un sitio con WordPress y probar la instalación de algún tema.
 
