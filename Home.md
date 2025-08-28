@@ -6,6 +6,6 @@ ClinicFlow es un portafolio profesional desarrollado en WordPress, basado en un 
 
 ## En esta Wiki iremos dejando registro de:
 
-- [Ceremonias Scrum](Registro-de-Ceremonias‐Sprint 0) 
+- [Ceremonias Scrum](Registro-de-Ceremonias) 
 - [Documentación](Documentación) 
 - [Integrantes del Equipo y Responsabilidades](Integrantes-del-Equipo-y-Responsabilidades)
