@@ -1,4 +1,4 @@
-### _Les integrantes del equipo ClinicFlow somos:_
+### _Les integrantes del equipo_ ## ClinicFlow ### _somos:_
 
 
 ### **Miguel Ángel Flores Meehan**:
