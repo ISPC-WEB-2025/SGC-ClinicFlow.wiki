@@ -40,8 +40,16 @@ Objetivo: Planificación del Sprint 0 - Configuración inicial, documentación b
 - Mike: crear repo, asignar issues en kanban
 
 Todos:
-  - Comunicación diaria por WhatsApp.
-  - Reunión de revisión el jueves 28/08 a las 20:00 hs.
-  - Todos deben actualizar sus tareas en el tablero Kanban de GitHub.
-  - Llegar a la reunión de revisión con el estado de las tareas al día.
-  - Instalar xammpp y wordpress e investigar temas para nuestra tienda virtual.
+ - Comunicación diaria por WhatsApp.
+ - Reunión de revisión el jueves 28/08 a las 20:00 hs.
+ - Todos deben actualizar sus tareas en el tablero Kanban de GitHub.
+ - Llegar a la reunión de revisión con el estado de las tareas al día.
+ - Instalar xammpp y wordpress e investigar temas para nuestra tienda virtual.
+
+## Acuerdos por grupo de whatsapp
+
+- Tomás: desplegar página de prueba en infinityfree
+- Explorar opciones para desarrollar tanto portafolios profesionales como tiendas ecommerce
+- Subir capturas de instalación a drive
+- Aylén y Mike: revisión de readme y wiki
+- Realizar documento con link a repositorio, usuario y contraseñas y capturas de las instalaciones.
