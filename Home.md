@@ -13,4 +13,4 @@ ClinicFlow es un portafolio profesional desarrollado en WordPress, basado en un 
 - [Ceremonias Scrum](Registro-de-Ceremonias) 
 - [Documentación](Documentación) 
 - [Integrantes del Equipo y Responsabilidades](Integrantes-del-Equipo-y-Responsabilidades)
-- [Configuración del entorno (capturas de pantalla](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/Configuraci%C3%B3n-del-entorno-(capturas-de-pantalla))
+- [Configuración del entorno (capturas de pantalla)](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/Configuraci%C3%B3n-del-entorno-(capturas-de-pantalla))
