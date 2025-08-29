@@ -1,4 +1,4 @@
-## Bienvenidos a la Wiki de ClinicFlow
+[text](url)## Bienvenidos a la Wiki de ClinicFlow
 
 Esta Wiki sirve para centralizar toda la documentación, procesos y responsabilidades del equipo durante el desarrollo del proyecto. 
 
@@ -14,6 +14,6 @@ De acuerdo a lo explicado en clases, luego, orientamos el proyecto al desarrollo
 
 - [Ceremonias Scrum](Registro-de-Ceremonias) 
 - [Documentación](Documentación)
-- [Estructura de Navegación del Sitio](Estructura de Navegación del Sitio) 
+- [Estructura de Navegación del Sitio](Estructura-de-Navegación-del-Sitio) 
 - [Integrantes del Equipo y Responsabilidades](Integrantes-del-Equipo-y-Responsabilidades)
 - [Configuración del entorno (capturas de pantalla)](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/Configuraci%C3%B3n-del-entorno-(capturas-de-pantalla))
