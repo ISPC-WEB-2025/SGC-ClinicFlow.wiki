@@ -8,4 +8,6 @@ En esta sección, incluimos las pruebas referidas a las tareas de configuración
 * **Brenda Soledad Pogliano** > https://docs.google.com/document/d/1_S86ZavukOv7JjUOjBIOyJemsJeFEADm6b51zmq5Iuc/edit?usp=drive_link
 * **Aylén Carolina Bartolino Luna** > https://docs.google.com/document/d/1DQobM7w4ktAeCZGp11G2XbrexmDLkznZOjFeZITxuBg/edit?usp=drive_link
 
-#### Link al sitio en **InfinityFree** > 
+#### Link al sitio en **InfinityFree** >
+
+[Clinic Flow Landing Page](https://clinicflow.fwh.is/?i=1)
