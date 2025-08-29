@@ -1,12 +1,14 @@
 ## Bienvenidos a la Wiki de ClinicFlow
+
 Esta Wiki sirve para centralizar toda la documentación, procesos y responsabilidades del equipo durante el desarrollo del proyecto. 
 
 En base a la consigna provista por la materia, orientamos el Sprint 0 al desarrollo de los primeros pasos para poner en marcha un sitio web profesional que se titulará Clinic Flow, al igual que nuestro actual equipo de trabajo. En esta primera instancia, nos abocamos a configurar el entorno, instalando XAMPP y WordPress en nuestros equipos. Cada une de nosotres realizó las instalaciones solicitadas en sus computadoras y creó un sitio, un usuario administrador y una contraseña segura. Por otra parte, generamos un repositorio en nuestra organización de GitHub. Dentro de la wiki, creamos varias secciones que describiremos aquí abajo. 
 
 
 ## Historia del proyecto
-ClinicFlow es un portafolio profesional desarrollado en WordPress, basado en un sistema académico de gestión de internaciones que evolucionó hacia una Landing Page profesional. La wiki contiene detalles de estructura, navegación y diseño del frontend.
 
+Inicialmente planteamos el proyecto orientado a una "Tienda Comercial Profesional". 
+De acuerdo a lo explicado en clases, luego, orientamos el proyecto al desarrollo de una Landing Page profesional que busca reflejar la identidad de ClinicFlow como empresa digital, una presentación de sus integrantes y además tener un apartado dedicado a la comercialización de los planos y diagramas de la aplicación original.
 
 ## En esta Wiki iremos dejando registro de:
 
