@@ -1,4 +1,4 @@
-### _Les integrantes del equipo_ **ClinicFlow** _somos:_
+### Les integrantes del equipo **ClinicFlow** somos:
 
 #### **Miguel Ángel Flores Meehan**:
   - Crear repositorio en la organización del equipo.
