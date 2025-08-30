@@ -1,6 +1,6 @@
 # Estructura de navegación del sitio:
 
-## Inicialmente realizamos esta estructura del sitio más orientada a un portafolio:
+## Estructura inicial (orientada a un portafolio)
 
 ### Nivel 1 (Menú Principal)
 
