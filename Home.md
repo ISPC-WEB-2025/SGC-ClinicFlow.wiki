@@ -1,4 +1,4 @@
-[text](url)## Bienvenidos a la Wiki de ClinicFlow
+# Bienvenidos a la Wiki de ClinicFlow
 
 Esta Wiki sirve para centralizar toda la documentación, procesos y responsabilidades del equipo durante el desarrollo del proyecto. 
 
