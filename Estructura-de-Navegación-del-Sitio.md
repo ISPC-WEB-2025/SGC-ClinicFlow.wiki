@@ -60,13 +60,9 @@ Se propone el siguiente diseño detallado del plan de menú y contenido por pág
 
 <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/ced35899-c6b5-47b4-b6aa-305f3da3f73e" />
 
-## Reestructuración del sitio, INCLUYENDO TIENDA VIRTUAL
-
-¡Claro que sí! Aquí tienes la propuesta de reestructuración en formato Markdown para que puedas copiar y pegar.
-
 ---
 
-## Propuesta de reestructuración de la página web
+## Reestructuración del sitio, INCLUYENDO TIENDA VIRTUAL
 
 Simplificamos el menú principal y agrupamos las subpáginas de manera más intuitiva.
 
