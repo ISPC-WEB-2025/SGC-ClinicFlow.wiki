@@ -1,11 +1,45 @@
-# Documentación
+# Resumen Ejecutivo
 
-## Estructura del sitio
+## Antecedentes del Proyecto y Alcance
 
-## Plan de menu
+El proyecto "ClinicFlow" fue concebido como un ejercicio académico con el objetivo de simular el desarrollo de un sitio web corporativo en un entorno de trabajo colaborativo. Utilizando el sistema de gestión de contenidos (CMS) WordPress, el equipo se propuso crear una plataforma digital que sirviera tanto como escaparate para la empresa ficticia como de portafolio profesional para sus cinco miembros. El alcance del proyecto abarcó la concepción estratégica, la implementación técnica, el despliegue en un entorno de producción, y la documentación exhaustiva de cada fase, culminando con la migración del sitio a un dominio final para garantizar su estabilidad y accesibilidad.
 
-## Despliegue en infinityfree
+## Pila Tecnológica y Metodología Clave
 
-Creamos una cuenta gratuita en la que instalamos wordpress usando softaculous como vemos en la siguiente imagen:
-<img width="771" height="567" alt="image" src="https://github.com/user-attachments/assets/a9cec603-74de-4118-b2bc-e21ad9bc6dba" />
+La solución técnica se construyó sobre el CMS WordPress, aprovechando su ecosistema de plugins para la maquetación visual y la gestión de contenido. Las herramientas principales empleadas fueron Elementor para el diseño de páginas de arrastrar y soltar, y Resume Builder para la creación de currículums estandarizados. En el ámbito de la gestión de proyectos, el equipo adoptó de manera orgánica un modelo de trabajo flexible basado en los principios de Kanban. Las tareas se organizaron en un tablero de GitHub con las columnas *To Do*, *In Progress* y *Done*, lo que facilitó la visualización del flujo de trabajo y la adaptación a las disponibilidades de cada miembro. Para la coordinación y el intercambio de información, se utilizaron plataformas de comunicación como WhatsApp y se gestionó la documentación en GitHub, lo que permitió un registro de los hitos y las decisiones clave del proyecto.
+
+## Conclusiones y Lecciones Aprendidas
+
+El proyecto concluyó con la exitosa creación y migración de un sitio web plenamente funcional que cumple con los requisitos establecidos en el enunciado. Se logró superar una serie de desafíos técnicos y de coordinación, incluyendo la resolución de conflictos entre plugins, la inestabilidad del entorno de desarrollo inicial, y la migración manual de la plataforma a un hosting más robusto. La experiencia demostró que una comunicación transparente y la capacidad para resolver problemas complejos son tan importantes como la ejecución técnica. Los principales aprendizajes giran en torno a la necesidad de una planificación robusta para mitigar los riesgos inherentes a los entornos de desarrollo volátiles y a la importancia de unificar la visión del proyecto desde sus etapas más tempranas para evitar retrabajos.
+
+---
+
+# Visión Estratégica y Arquitectura del Proyecto
+
+## Misión y Visión de la Empresa "ClinicFlow"
+
+Para dotar al proyecto de una identidad corporativa formal, el equipo estableció una misión y visión adaptadas de los objetivos del proyecto original de la materia de Programación Full Stack. Se formalizó la misión como "Potenciar a nuestros clientes con herramientas digitales innovadoras, ofreciendo una experiencia fluida e intuitiva que resuelva desafíos reales, mientras crecemos continuamente como un equipo profesional líder". Por su parte, la visión se definió como "Ser reconocidos como un proveedor de primera línea en soluciones digitales escalables, convirtiéndonos en un socio clave para clínicas y sanatorios que busquen optimizar sus operaciones a través de nuestros sistemas de gestión avanzados".
+
+La formulación de estos enunciados estratégicos fue una decisión crucial para la dirección del proyecto. La ambigüedad inicial en la consigna, donde el profesor verbalmente sugería una tienda virtual mientras que el documento oficial se centraba en un portafolio, generó confusión y debates iniciales en el equipo. La resolución de esta contradicción se logró al optar por una estructura de "portafolio profesional" en lugar de un e-commerce. Esta elección no fue un simple descarte de una opción, sino una respuesta profesional a la ambigüedad de un cliente (en este caso, el docente). Al formalizar el objetivo de la página como un sitio de presentación corporativa, el equipo priorizó la coherencia y la claridad del alcance del proyecto, transformando la incertidumbre en un plan de acción concreto y unificado.
+
+## Arquitectura del Sitio Web y Mapa de Contenidos
+
+La arquitectura del sitio web se diseñó para ser intuitiva y estructurada, reflejando las secciones de una empresa de desarrollo de software. El menú de navegación se compuso de las siguientes páginas principales, cada una con un propósito específico:
+
+* **Home:** La página de inicio, que actúa como portada y contiene un resumen del equipo y los servicios.
+* **Presentación:** Una página dedicada a la Misión y la Visión de la empresa.
+* **Integrantes:** Muestra los perfiles de los miembros del equipo, sirviendo como un índice para los currículums individuales.
+* **Experiencia Laboral y Tecnologías:** Secciones del portafolio del equipo.
+* **Contacto:** Incluye un formulario de contacto y otros medios para la comunicación.
+
+La estructura final de la página web es un resultado directo de un enfoque híbrido en el diseño del contenido. Las capturas de pantalla del proyecto muestran una dualidad: la página de inicio presenta la identidad corporativa de "ClinicFlow", mientras que las páginas individuales de los miembros funcionan como portafolios personales. Esta configuración no fue un error de diseño, sino una solución elegante que permitió al equipo cumplir con ambos requisitos del proyecto. La página principal sirve como una landing page que introduce la empresa y sus servicios, mientras que el menú Integrantes enlaza a los CVs individuales, permitiendo a cada desarrollador exhibir sus habilidades y experiencia de forma detallada. Esta aproximación demuestra una comprensión de las necesidades del proyecto, al tiempo que facilita a los miembros del equipo la creación de sus propios espacios de presentación individual.
+
+<img width="1387" height="863" alt="image" src="https://github.com/user-attachments/assets/818d1e5e-5917-44aa-aac7-de9e857dc3b2" />
+<img width="1359" height="871" alt="image" src="https://github.com/user-attachments/assets/af220d72-2ba4-49b0-9340-5a73a670de27" />
+<img width="1210" height="712" alt="image" src="https://github.com/user-attachments/assets/a3750030-d5c3-4e7d-b237-7f6038c5f83e" />
+<img width="1246" height="891" alt="image" src="https://github.com/user-attachments/assets/350fc503-8cec-4f31-b41a-0dca7622870c" />
+<img width="1883" height="374" alt="image" src="https://github.com/user-attachments/assets/677cf308-906f-4a31-b26b-166268ab1f73" />
+
+
+
 
