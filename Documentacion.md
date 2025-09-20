@@ -40,6 +40,26 @@ La estructura final de la página web es un resultado directo de un enfoque híb
 <img width="1246" height="891" alt="image" src="https://github.com/user-attachments/assets/350fc503-8cec-4f31-b41a-0dca7622870c" />
 <img width="1883" height="374" alt="image" src="https://github.com/user-attachments/assets/677cf308-906f-4a31-b26b-166268ab1f73" />
 
+# Gestión de Proyectos y Dinámica del Equipo
+
+## Metodología de Trabajo
+
+A lo largo del proyecto, la gestión de tareas se centró principalmente en la coordinación a través de **WhatsApp**. Si bien la adopción de un tablero **Kanban** en GitHub con las columnas *To Do*, *In Progress* y *Done* se realizó en Sprint0, y se planifica hacerlo mejor para un futuro sprint, en el Sprint 1 el equipo se adaptó a un flujo de trabajo flexible basado en la disponibilidad de cada miembro.
+
+---
+
+## Hitos de la Colaboración
+
+| Hito / Decisión | Descripción Detallada | Consecuencia / Impacto |
+| :--- | :--- | :--- |
+| 23/08/2025 | Creación del subgrupo en WhatsApp para la coordinación del proyecto. | Establecimiento del canal de comunicación principal y un registro asincrónico de las decisiones iniciales. |
+| 24/08/2025 | Aclaración de la consigna: se decide que el proyecto es un portafolio, no un e-commerce. | Se define un alcance claro, lo que reduce la incertidumbre y enfoca los esfuerzos del equipo. |
+| 27/08/2025 | Creación de usuarios en WordPress para cada miembro. | Habilita la colaboración directa en el CMS, aunque genera conflictos de edición y duplicación de contenido. |
+| 04/09/2025 | Inicio del Sprint 1 y definición de roles. | Se estructura el trabajo en fases para avanzar de manera organizada, asignando responsabilidades específicas a cada miembro. |
+| 09/09/2025 | Inicio Desarrollo de la estructura de la página y creación de contenido inicial. | Se elige el tema, se crean las primeras páginas y se empieza a dar forma al sitio. |
+| 15/09/2025 | Identificación de problemas de rendimiento en el hosting gratuito. | Se toma la decisión de migrar el sitio para garantizar la estabilidad del trabajo y evitar la pérdida de avances. |
+| 18/09/2025 | Migración exitosa del sitio de InfinityFree a un nuevo hosting. | Se superan los problemas técnicos iniciales y el sitio se prepara para el despliegue final en el dominio clinicflow.com.ar. |
+
 
 
 
