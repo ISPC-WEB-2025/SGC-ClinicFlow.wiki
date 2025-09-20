@@ -78,3 +78,34 @@ El chat de WhatsApp, aunque informal, funcionó como el registro principal de la
 
 [[Registro de Ceremonias de Sprint0](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/Registro-de-Ceremonias)]
 
+# Pila Tecnológica e Implementación Detallada
+
+## Entorno de Desarrollo y Despliegue
+
+El proyecto se inició en un entorno de desarrollo local (XAMPP) y fue desplegado en un hosting gratuito (InfinityFree) con un subdominio temporal. Aunque esta elección inicial fue conveniente por su accesibilidad, pronto se convirtió en la principal fuente de problemas recurrentes. El entorno de InfinityFree presentaba una lentitud excesiva, caídas frecuentes y restricciones que impedían un trabajo fluido. Esta inestabilidad no solo afectó la productividad del equipo, sino que también generó un flujo de trabajo fragmentado, lo que demostró que la elección de la infraestructura tiene un impacto directo en la capacidad de entrega de un proyecto.
+
+## Proceso de Migración del Sitio Web
+
+Los problemas de rendimiento del hosting inicial condujeron a una decisión crítica: la migración del sitio web a un nuevo proveedor. El equipo se vio forzado a ejecutar un proceso de migración manual, ya que los plugins de migración automatizada, como All-in-One WP Migration, no funcionaban correctamente en el entorno de InfinityFree. Este proceso, aunque complejo y tedioso, se convirtió en una demostración fundamental de las habilidades técnicas del equipo.
+
+El proceso de migración se llevó a cabo en varios pasos:
+
+* **Exportación de la Base de Datos:** Se utilizó phpMyAdmin para exportar el archivo `.sql` de la base de datos de WordPress. Esta base de datos contenía todo el contenido dinámico del sitio.
+* **Transferencia de Archivos:** Se empleó un cliente FTP como FileZilla para descargar y subir la carpeta `htdocs`, que contenía los archivos principales de WordPress, plugins, y temas, al nuevo servidor.
+* **Importación y Configuración:** Una vez en el nuevo hosting, se importó el archivo `.sql` y se editó manualmente el archivo `wp-config.php` para actualizar los datos de la base de datos, incluyendo `DB_NAME`, `DB_USER` y `DB_PASSWORD`.
+
+Finalmente, la migración requirió la actualización manual de las URLs del sitio en la base de datos a través de phpMyAdmin para que los enlaces internos funcionaran correctamente. Este proceso, aunque fue un gran desafío, sirvió como una prueba de fuego para la capacidad del equipo de resolver problemas complejos de infraestructura, una habilidad que va mucho más allá del simple uso de herramientas preconfiguradas.
+
+## Plugins y Herramientas Específicas del Proyecto
+
+El equipo implementó una variedad de plugins para construir y gestionar el sitio, lo que aceleró el desarrollo y añadió funcionalidades clave.
+
+| Herramienta / Plugin | Propósito Declarado | Uso Real y Observaciones |
+| :--- | :--- | :--- |
+| **Elementor** | Page builder visual. | Se utilizó para la maquetación de páginas (`Home`, `Presentación`) con su editor de arrastrar y soltar, incluyendo el diseño del menú y las tarjetas de los miembros. |
+| **Resume Builder** | Creación de currículums. | Permitió a cada miembro generar un CV estandarizado y incrustarlo en su página personal usando un `shortcode`. |
+| **Contact Form 7** | Formularios de contacto. | Se utilizó para crear el formulario en la página de Contacto, cumpliendo con la consigna de incluir al menos tres formas de contacto. |
+| **WP Migration, UpdraftPlus** | Migración y backup. | Aunque se instalaron, no funcionaron correctamente en el hosting gratuito, lo que forzó al equipo a realizar una migración manual, y el plugin de backup fue "eliminado". |
+
+La elección de estas herramientas ilustra el dilema entre la simplicidad y la complejidad del entorno. Mientras que plugins como **Elementor** y **Resume Builder** simplificaron tareas de diseño y contenido, la instalación de múltiples plugins en un entorno inestable (InfinityFree) se convirtió en una fuente de problemas técnicos. La duplicación de contenido y la inestabilidad de la página fueron el resultado de conflictos entre plugins y el entorno de hosting. La resolución de estos problemas requirió desinstalar plugins innecesarios y limpiar la base de datos, lo que demuestra que la gestión de dependencias y la depuración son habilidades cruciales en un proyecto de desarrollo web. La solución a menudo no radica en la adición de más herramientas, sino en la comprensión de su impacto en el rendimiento y la compatibilidad.
+
