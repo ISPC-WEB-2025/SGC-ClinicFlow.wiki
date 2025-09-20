@@ -48,6 +48,8 @@ La estructura final de la página web es un resultado directo de un enfoque híb
 
 A lo largo del proyecto, la gestión de tareas se centró principalmente en la coordinación a través de **WhatsApp**. Si bien la adopción de un tablero **Kanban** en GitHub con las columnas *To Do*, *In Progress* y *Done* se realizó en Sprint0, y se planifica hacerlo mejor para un futuro sprint, en el Sprint 1 el equipo se adaptó a un flujo de trabajo flexible basado en la disponibilidad de cada miembro.
 
+[[Link a distribución y revisión de tareas](https://docs.google.com/spreadsheets/d/1ebGm5JT6_5U7kg66KU4HuJRimvIgHSiT7o5vvNB2Dk0/edit?gid=1428212148#gid=1428212148)]
+
 ---
 
 ## Hitos de la Colaboración
