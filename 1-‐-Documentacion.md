@@ -79,6 +79,7 @@ A continuación, se presenta un desglose de las principales contribuciones de ca
 | Bren Pogliano | Organizadora y gestora. | Se encargó de la creación inicial del repositorio, de la organización de tareas y del diseño de la página de inicio y el footer. Tamb | Gestión de proyectos, organización de tareas, y diseño de la estructura del sitio. |
 | Aylén | Organizadora de la comunicación y documentadora. | Estructuró los chats de grupo para evitar la pérdida de información y coordinó la documentación de los miembros. | Organización, comunicación, y gestión de la documentación. |
 | Tomás Nieto | Desarrollador técnico especializado. | Fue responsable de la implementación de los formularios de contacto y contribuyó en la configuración de Elementor y otros plugins. | Conocimiento de plugins, formularios de contacto, y maquetación avanzada. |
+
 **Nota:** Bren y Aylén trabajaron intensamente en la fase de edición final del sitio, con Bren liderando la corrección de detalles y Aylén brindando soporte crucial en la revisión.
 
 ## Registro de Reuniones y Hitos de la Colaboración
