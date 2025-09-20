@@ -80,7 +80,7 @@ La asignación de roles y responsabilidades evolucionó a lo largo del proyecto,
 
 El chat de WhatsApp, aunque informal, funcionó como el registro principal de las decisiones y el progreso del proyecto. Las reuniones, a menudo asincrónicas, fueron cruciales para la resolución de conflictos y la asignación de tareas. La comunicación constante, aunque a veces caótica, fue lo que permitió que el equipo superara los obstáculos técnicos y de coordinación. El registro de estas interacciones (en la tabla previa) permite ver una cronología clara de los hitos del proyecto, desde la creación del grupo hasta la implementación de las soluciones finales.
 
-[[Registro de Ceremonias de Sprint0](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/Registro-de-Ceremonias)]
+[[Registro de Ceremonias de Sprint0](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/5-%E2%80%90-Registro-de-Ceremonias)]
 
 # Pila Tecnológica e Implementación Detallada
 
