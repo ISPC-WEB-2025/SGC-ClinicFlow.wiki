@@ -1,5 +1,7 @@
 # Resumen Ejecutivo
 
+Esta sección recopila y analiza los desafíos técnicos y de coordinación que enfrentó el equipo a lo largo del proyecto. Toda la información aquí presente fue extraída de los chats de grupo, las reuniones asincrónicas y los hitos clave, con el propósito de generar una documentación exhaustiva para la wiki del proyecto.
+
 ## Antecedentes del Proyecto y Alcance
 
 El proyecto "ClinicFlow" fue concebido como un ejercicio académico con el objetivo de simular el desarrollo de un sitio web corporativo en un entorno de trabajo colaborativo. Utilizando el sistema de gestión de contenidos (CMS) WordPress, el equipo se propuso crear una plataforma digital que sirviera tanto como escaparate para la empresa ficticia como de portafolio profesional para sus cinco miembros. El alcance del proyecto abarcó la concepción estratégica, la implementación técnica, el despliegue en un entorno de producción, y la documentación exhaustiva de cada fase, culminando con la migración del sitio a un dominio final para garantizar su estabilidad y accesibilidad.
@@ -108,4 +110,24 @@ El equipo implementó una variedad de plugins para construir y gestionar el siti
 | **WP Migration, UpdraftPlus** | Migración y backup. | Aunque se instalaron, no funcionaron correctamente en el hosting gratuito, lo que forzó al equipo a realizar una migración manual, y el plugin de backup fue "eliminado". |
 
 La elección de estas herramientas ilustra el dilema entre la simplicidad y la complejidad del entorno. Mientras que plugins como **Elementor** y **Resume Builder** simplificaron tareas de diseño y contenido, la instalación de múltiples plugins en un entorno inestable (InfinityFree) se convirtió en una fuente de problemas técnicos. La duplicación de contenido y la inestabilidad de la página fueron el resultado de conflictos entre plugins y el entorno de hosting. La resolución de estos problemas requirió desinstalar plugins innecesarios y limpiar la base de datos, lo que demuestra que la gestión de dependencias y la depuración son habilidades cruciales en un proyecto de desarrollo web. La solución a menudo no radica en la adición de más herramientas, sino en la comprensión de su impacto en el rendimiento y la compatibilidad.
+
+# Retrospectiva del Proyecto: Desafíos y Lecciones Aprendidas
+
+Esta sección recopila y analiza los desafíos técnicos y de coordinación que enfrentó el equipo a lo largo del proyecto. Toda la información aquí presente fue extraída de los chats de grupo, las reuniones asincrónicas y los hitos clave, con el propósito de generar una documentación exhaustiva para la wiki del proyecto.
+
+## Análisis de Desafíos Técnicos
+
+El proyecto enfrentó una serie de desafíos técnicos que pusieron a prueba la resiliencia del equipo:
+
+* **Problemas de Rendimiento:** La lentitud del sitio web en el hosting gratuito fue un obstáculo constante que afectó la productividad y generó frustración. La experiencia de usuario, tanto para los desarrolladores como para los visitantes, se vio comprometida, lo que resalta la importancia de elegir un entorno de despliegue adecuado.
+* **Conflictos de Plugins:** La adición y remoción de plugins provocó errores en la visualización, duplicación de contenido y la corrupción de páginas enteras. Estos conflictos, a menudo difíciles de diagnosticar, requirieron una depuración constante y la desactivación de plugins que no eran esenciales para el funcionamiento del sitio.
+* **Complicaciones en la Migración:** A pesar de ser un paso necesario, el proceso de migración fue una fuente de problemas significativos. El equipo tuvo que resolver fallos con la transferencia de archivos, bucles de redirección y la corrupción de la base de datos, lo que demuestra la fragilidad de los proyectos que dependen de entornos volátiles.
+
+## Análisis de Desafíos de Coordinación
+
+Los desafíos no fueron exclusivamente técnicos; la coordinación del equipo también enfrentó obstáculos:
+
+* **Ambigüedad de la Consigna:** La falta de claridad en el enunciado del proyecto, que generó una dicotomía entre el enfoque de portafolio y e-commerce, resultó en un debate prolongado y un retrabajo innecesario en las primeras etapas.
+* **Comunicación Asincrónica:** El uso intensivo de un chat de grupo, aunque útil, provocó la pérdida de información importante debido al gran volumen de mensajes y a la dificultad de seguir conversaciones para los miembros que no podían estar en línea constantemente. La naturaleza informal del medio también diluyó la comunicación de hitos cruciales.
+* **Colaboración en un Entorno Inconsistente:** La imposibilidad de replicar un entorno de desarrollo local uniforme para todos los miembros, combinada con la inestabilidad del hosting, causó conflictos de fusión y ediciones que se perdían, lo que generó un problema de control de versiones y la necesidad de un miembro que centralizara la resolución de los errores.
 
