@@ -1,4 +1,4 @@
-# Interfaz
+# Documentación
 
 ## Estructura del sitio
 
