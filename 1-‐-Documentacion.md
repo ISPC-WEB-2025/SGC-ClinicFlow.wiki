@@ -8,7 +8,7 @@ El proyecto "ClinicFlow" fue concebido como un ejercicio académico con el objet
 
 ## Pila Tecnológica y Metodología Clave
 
-La solución técnica se construyó sobre el CMS WordPress, aprovechando su ecosistema de plugins para la maquetación visual y la gestión de contenido. Las herramientas principales empleadas fueron Elementor para el diseño de páginas de arrastrar y soltar, y Resume Builder para la creación de currículums estandarizados. En el ámbito de la gestión de proyectos, el equipo adoptó de manera orgánica un modelo de trabajo flexible basado en los principios de Kanban. Las tareas se organizaron en un tablero de GitHub con las columnas *To Do*, *In Progress* y *Done*, lo que facilitó la visualización del flujo de trabajo y la adaptación a las disponibilidades de cada miembro. Para la coordinación y el intercambio de información, se utilizaron plataformas de comunicación como WhatsApp y se gestionó la documentación en GitHub, lo que permitió un registro de los hitos y las decisiones clave del proyecto.
+La solución técnica se construyó sobre el CMS WordPress, aprovechando su ecosistema de plugins para la maquetación visual y la gestión de contenido. Las herramientas principales empleadas fueron Elementor para el diseño de páginas de arrastrar y soltar, y Resume Builder para la creación de currículums estandarizados. En el ámbito de la gestión de proyectos, el equipo adoptó de manera orgánica un modelo de trabajo flexible basado en los principios de Kanban. Para la coordinación y el intercambio de información, se utilizaron plataformas de comunicación como WhatsApp y se gestionó la documentación en GitHub, lo que permitió un registro de los hitos y las decisiones clave del proyecto.
 
 ## Conclusiones y Lecciones Aprendidas
 
@@ -66,15 +66,20 @@ A lo largo del proyecto, la gestión de tareas se centró principalmente en la c
 
 ## Estructura del Equipo y División de Responsabilidades
 
-La asignación de roles y responsabilidades evolucionó a lo largo del proyecto, pasando de una distribución de tareas inicial a un modelo de "roles rotativos y pares" que se consideró más equitativo y realista. A continuación, se presenta un desglose de las principales contribuciones de cada miembro, que demuestran una colaboración activa y la complementariedad de habilidades.
+La asignación de roles y responsabilidades evolucionó a lo largo del proyecto, pasando de una distribución de tareas inicial a un modelo de "roles rotativos y pares" que se consideró más equitativo y realista. 
+
+Cada integrante del equipo recibió un usuario individual de WordPress, lo que les permitió crear y personalizar su propio CV directamente en el sitio utilizando el plugin Resume Builder. Esta configuración facilitó la autonomía de cada miembro para gestionar su contenido personal mientras mantenía la coherencia visual del proyecto.
+
+A continuación, se presenta un desglose de las principales contribuciones de cada miembro, que demuestran una colaboración activa y la complementariedad de habilidades.
 
 | Miembro | Rol Asumido | Contribuciones Clave | Habilidades Demostradas |
 | :--- | :--- | :--- | :--- |
 | Mike | Líder de facto y coordinador técnico. | Lideró la creación del repositorio y la migración del sitio. Creó tutoriales para el equipo y resolvió los conflictos técnicos más complejos. | Arquitectura de proyectos, gestión de infraestructuras, resolución de problemas (debugging). |
 | Virginia | Diseñadora y colaboradora activa. | Propuso y configuró el plugin de currículums, diseñó la estructura del menú, y resolvió problemas de visualización y duplicación. | Diseño web, maquetación visual, y depuración de la interfaz de usuario. |
-| Bren Pogliano | Organizadora y gestora. | Se encargó de la creación inicial del repositorio, del tablero Kanban y del diseño de la página de inicio y el footer. | Gestión de proyectos, organización de tareas, y diseño de la estructura del sitio. |
+| Bren Pogliano | Organizadora y gestora. | Se encargó de la creación inicial del repositorio, de la organización de tareas y del diseño de la página de inicio y el footer. Tamb | Gestión de proyectos, organización de tareas, y diseño de la estructura del sitio. |
 | Aylén | Organizadora de la comunicación y documentadora. | Estructuró los chats de grupo para evitar la pérdida de información y coordinó la documentación de los miembros. | Organización, comunicación, y gestión de la documentación. |
 | Tomás Nieto | Desarrollador técnico especializado. | Fue responsable de la implementación de los formularios de contacto y contribuyó en la configuración de Elementor y otros plugins. | Conocimiento de plugins, formularios de contacto, y maquetación avanzada. |
+**Nota:** Bren y Aylén trabajaron intensamente en la fase de edición final del sitio, con Bren liderando la corrección de detalles y Aylén brindando soporte crucial en la revisión.
 
 ## Registro de Reuniones y Hitos de la Colaboración
 
@@ -102,13 +107,21 @@ Finalmente, la migración requirió la actualización manual de las URLs del sit
 
 ## Plugins y Herramientas Específicas del Proyecto
 
-El equipo implementó una variedad de plugins para construir y gestionar el sitio, lo que aceleró el desarrollo y añadió funcionalidades clave.
+El equipo implementó una variedad de plugins y seleccionó un tema específico para construir y gestionar el sitio, lo que aceleró el desarrollo y añadió funcionalidades clave.
+
+### Tema Base
+
+| Herramienta | Propósito | Uso Real y Observaciones |
+| :--- | :--- | :--- |
+| **VW Portfolio** | Tema de WordPress orientado a portafolios profesionales. | Se utilizó como tema base del proyecto, proporcionando una estructura visual profesional y responsive adaptada a las necesidades de presentación del equipo. |
+
+### Plugins Utilizados
 
 | Herramienta / Plugin | Propósito Declarado | Uso Real y Observaciones |
 | :--- | :--- | :--- |
 | **Elementor** | Page builder visual. | Se utilizó para la maquetación de páginas (`Home`, `Presentación`) con su editor de arrastrar y soltar, incluyendo el diseño del menú y las tarjetas de los miembros. |
 | **Resume Builder** | Creación de currículums. | Permitió a cada miembro generar un CV estandarizado y incrustarlo en su página personal usando un `shortcode`. |
-| **Contact Form 7** | Formularios de contacto. | Se utilizó para crear el formulario en la página de Contacto, cumpliendo con la consigna de incluir al menos tres formas de contacto. |
+| **Fluent Forms** | Formularios de contacto. | Se utilizó para crear el formulario en la página de Contacto, cumpliendo con la consigna de incluir al menos tres formas de contacto. |
 | **WP Migration, UpdraftPlus** | Migración y backup. | Aunque se instalaron, no funcionaron correctamente en el hosting gratuito, lo que forzó al equipo a realizar una migración manual, y el plugin de backup fue "eliminado". |
 
 La elección de estas herramientas ilustra el dilema entre la simplicidad y la complejidad del entorno. Mientras que plugins como **Elementor** y **Resume Builder** simplificaron tareas de diseño y contenido, la instalación de múltiples plugins en un entorno inestable (InfinityFree) se convirtió en una fuente de problemas técnicos. La duplicación de contenido y la inestabilidad de la página fueron el resultado de conflictos entre plugins y el entorno de hosting. La resolución de estos problemas requirió desinstalar plugins innecesarios y limpiar la base de datos, lo que demuestra que la gestión de dependencias y la depuración son habilidades cruciales en un proyecto de desarrollo web. La solución a menudo no radica en la adición de más herramientas, sino en la comprensión de su impacto en el rendimiento y la compatibilidad.
