@@ -13,3 +13,7 @@ En esta sección, incluimos las pruebas referidas a las tareas de configuración
 #### Link al sitio en **InfinityFree** >
 
 [Clinic Flow Landing Page](https://clinicflow.fwh.is/?i=1)
+
+#### Link a capturas de usuarios de Wordpress
+
+[usuarios wordpress](https://docs.google.com/document/d/13k7q_mV8I3HeF9AarnPWEjXUprFIu01KHNFpxMY5tG0/edit?usp=sharing)
