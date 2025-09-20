@@ -60,6 +60,21 @@ A lo largo del proyecto, la gestión de tareas se centró principalmente en la c
 | 15/09/2025 | Identificación de problemas de rendimiento en el hosting gratuito. | Se toma la decisión de migrar el sitio para garantizar la estabilidad del trabajo y evitar la pérdida de avances. |
 | 18/09/2025 | Migración exitosa del sitio de InfinityFree a un nuevo hosting. | Se superan los problemas técnicos iniciales y el sitio se prepara para el despliegue final en el dominio clinicflow.com.ar. |
 
+## Estructura del Equipo y División de Responsabilidades
 
+La asignación de roles y responsabilidades evolucionó a lo largo del proyecto, pasando de una distribución de tareas inicial a un modelo de "roles rotativos y pares" que se consideró más equitativo y realista. A continuación, se presenta un desglose de las principales contribuciones de cada miembro, que demuestran una colaboración activa y la complementariedad de habilidades.
 
+| Miembro | Rol Asumido | Contribuciones Clave | Habilidades Demostradas |
+| :--- | :--- | :--- | :--- |
+| Mike | Líder de facto y coordinador técnico. | Lideró la creación del repositorio y la migración del sitio. Creó tutoriales para el equipo y resolvió los conflictos técnicos más complejos. | Arquitectura de proyectos, gestión de infraestructuras, resolución de problemas (debugging). |
+| Virginia | Diseñadora y colaboradora activa. | Propuso y configuró el plugin de currículums, diseñó la estructura del menú, y resolvió problemas de visualización y duplicación. | Diseño web, maquetación visual, y depuración de la interfaz de usuario. |
+| Bren Pogliano | Organizadora y gestora. | Se encargó de la creación inicial del repositorio, del tablero Kanban y del diseño de la página de inicio y el footer. | Gestión de proyectos, organización de tareas, y diseño de la estructura del sitio. |
+| Aylén | Organizadora de la comunicación y documentadora. | Estructuró los chats de grupo para evitar la pérdida de información y coordinó la documentación de los miembros. | Organización, comunicación, y gestión de la documentación. |
+| Tomás Nieto | Desarrollador técnico especializado. | Fue responsable de la implementación de los formularios de contacto y contribuyó en la configuración de Elementor y otros plugins. | Conocimiento de plugins, formularios de contacto, y maquetación avanzada. |
+
+## Registro de Reuniones y Hitos de la Colaboración
+
+El chat de WhatsApp, aunque informal, funcionó como el registro principal de las decisiones y el progreso del proyecto. Las reuniones, a menudo asincrónicas, fueron cruciales para la resolución de conflictos y la asignación de tareas. La comunicación constante, aunque a veces caótica, fue lo que permitió que el equipo superara los obstáculos técnicos y de coordinación. El registro de estas interacciones (en la tabla previa) permite ver una cronología clara de los hitos del proyecto, desde la creación del grupo hasta la implementación de las soluciones finales.
+
+[[Registro de Ceremonias de Sprint0](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/Registro-de-Ceremonias)]
 
