@@ -14,7 +14,7 @@ Información actualizada y ampliada de la Historia del proyecto en la sección [
 ## Entregables Sprint 2
 Link al ABP: [ABP](https://docs.google.com/document/d/1hi1aEdXUzz-IsfW2r2ygOl2CciJESReM/edit?usp=drive_link&ouid=117687819884921808242&rtpof=true&sd=true)
 
-Link al Poster: [Poster]()
+Link al Poster: [Poster](https://www.canva.com/design/DAG1WqQRw9I/-qQYgJJiJUS-lxlw1yFP9A/view?utm_content=DAG1WqQRw9I&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hbe5d732efe)
 
 Link al Video: [Video]()
 
