@@ -115,3 +115,24 @@ Objetivo del Sprint 2: Completar la estructura de navegación y estabilizar la a
 | *Tomás* | Terminé mi *entrada en blog* y la publiqué. | Asistir en la revisión de estilos y *corrección de *issues. | Ninguno. |
 | *Mike* | Finalicé la *modificación de la estructura del menú* (US02-TK22) y agregué *C# como página* individual. | Revisión general de la tienda y sus accesos. | Ninguno. |
 | *Virginia* | Avancé significativamente en el *póster ABP. | Finalizar el **video de respaldo del sitio* (Virginia). | Ninguno. |
+
+### *🔍 Revisión del Sprint 2 (09/10/2025)*
+
+El equipo presenta el progreso del Sprint 2, que logró el objetivo de estabilizar la apariencia y completar la mayoría del contenido requerido.
+
+*✅ Logros del Sprint 2*
+
+* *Estructura y Estilos:*
+    * *Header y Footer* unificados y corregidos en todas las páginas (*Aylen*).
+    * Corrección de *Fuente/Forms* (*Tomás) y **Estilos Generales* de la página (*Brenda*) para mejorar la consistencia visual.
+* *Contenido:*
+    * *5 entradas de Blog* publicadas (*Virginia, Tomás, Brenda*).
+    * Creación de la *Categoría "Experiencia"* para el blog (*Aylen*).
+    * Corrección de *Currículum propio* (*Tomás) y **Correcciones del Sprint anterior* (*Aylen, Brenda*).
+* *Funcionalidad:*
+    * Implementación base de la *Tienda WooCommerce* (*Mike*).
+    * *Agregación de Servicios/Productos* en la tienda (*Mike, Brenda, Aylen*).
+* *Páginas de Tecnologías:*
+    * *Creación de Páginas Individuales de Tecnologías* y *C#* (*Aylen, Mike*).
+    * *Modificación de la estructura del Menú* para agrupar tecnologías (*Mike*).
+    * *Edición final de la Página Principal de Tecnologías* (*Virginia*).
