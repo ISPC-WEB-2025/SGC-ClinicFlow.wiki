@@ -10,6 +10,7 @@ Inicialmente planteamos el proyecto orientado a una "Tienda Comercial Profesiona
 De acuerdo a lo explicado en clases, luego, orientamos el proyecto al desarrollo de una Landing Page profesional que busca reflejar la identidad de ClinicFlow como empresa digital, una presentación de sus integrantes y además tener un apartado dedicado a la comercialización de los planos y diagramas de la aplicación original.
 
 Información actualizada y ampliada de la Historia del proyecto en la sección [Documentación](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/Documentacion)
+
 Link al ABP: https://docs.google.com/document/d/1hi1aEdXUzz-IsfW2r2ygOl2CciJESReM/edit?usp=drive_link&ouid=117687819884921808242&rtpof=true&sd=true
 
 ## En esta Wiki iremos dejando registro de:
