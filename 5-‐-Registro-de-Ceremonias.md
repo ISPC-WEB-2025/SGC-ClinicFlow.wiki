@@ -53,3 +53,37 @@ Todos:
 - Subir capturas de instalación a drive
 - Aylén y Mike: revisión de readme y wiki
 - Realizar documento con link a repositorio, usuario y contraseñas y capturas de las instalaciones.
+
+# 🏁 Documentación del Sprint 2: Estabilización y Contenido
+
+*Rango del Sprint 2:* 26/09/2025 – 09/10/2025
+
+*Objetivo del Sprint 2:* *Completar la estructura de navegación, estabilizar la apariencia (Header/Footer/Estilos) y *generar el contenido base* requerido (Blog, CVs y Páginas de Tecnologías) para la entrega final.
+
+## *🎯 Planificación del Sprint 2 (26/09/2025)*
+
+*Participantes:* Aylen, Brenda, Tomás, Mike, Virginia.
+
+| Tarea Clave (Basada en Issues) | Prioridad | Asignación (Rol) |
+| :--- | :--- | :--- |
+| Corregir Header y Footer en todas las páginas (US02-TK54, US02-TK26). | Alta | Aylen |
+| Editar página principal de *Tecnologías* y agrupar submenús (US02-TK49, US02-TK22). | Alta | Virginia |
+| Crear páginas individuales de Tecnologías y Categoría Blog (US02-TK03, US02-TK30). | Media | Aylen / Mike |
+| Corregir estilos y accesibilidad de colores (US02-TK64). | Media | Brenda / Tomás |
+| Redactar y publicar entradas de *Blog* (US02-TK31, TK32, TK33, TK65, TK66). | Media | Virginia, Brenda, Tomás |
+| Crear y configurar la *Tienda WooCommerce* e introducir servicios (US02-TK37, US02-TK38). | Media | Mike / Brenda |
+| Corregir CV propio y accesos (US02-TK55, US02-TK61). | Baja | Tomás |
+
+---
+
+## *📞 Standups Diarios - Seguimiento por WhatsApp*
+
+### *Sprint Daily Standup: 29/09/2025*
+
+| Integrante | Lo que hice ayer | Lo que haré hoy | Impedimentos |
+| :--- | :--- | :--- | :--- |
+| *Aylen* | Trabajé en la unificación del *Footer* y *Header* (US02-TK54). Corregí los issues pendientes de estilos del Sprint 1. | Crear las *páginas individuales de Tecnologías* (US02-TK03). | Pequeños problemas de compatibilidad del Header en distintas plantillas de página. |
+| *Brenda* | Comencé con la revisión de los *estilos generales de la página* y la accesibilidad de colores (US02-TK64). | Empezar a redactar la *primera entrada del blog* (Brenda). | Necesito los nombres finales de los servicios para agregarlos al CMS. |
+| *Tomás* | Inicié la corrección de la *fuente* (FontForms) para asegurar la consistencia visual. | Trabajar en la corrección de mi propio *currículum* y los accesos (US02-TK61). | Ninguno. |
+| *Mike* | Investigando la instalación y configuración de *WooCommerce* (US02-TK37) para simular la tienda. | Realizar la *creación de la tienda* y añadir el servicio inicial. | Dificultad para encontrar un plugin de tienda ligero y funcional. |
+| *Virginia* | Inicié la *edición final de la página principal de Tecnologías* y su estructura (US02-TK49). | Redactar mi *entrada de blog* (US02-TK31). | Ninguno. |
