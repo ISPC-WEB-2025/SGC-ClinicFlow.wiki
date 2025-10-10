@@ -98,3 +98,14 @@ Todos:
 | *Tomás* | Terminé la *corrección de la fuente* y corregí mi *currículum propio* (US02-TK55/TK61). | Redactar mi *entrada en el blog* (Tomás). | Ninguno. |
 | *Mike* | Completé la *creación de la tienda* WooCommerce base (US02-TK37). | Iniciar la *modificación de la estructura del menú* para agrupar las tecnologías (US02-TK22). | Necesito el texto de las páginas de tecnologías de Aylen para estructurar bien el menú. |
 | *Virginia* | Finalicé mi *entrada de blog* y la publiqué. | Iniciar el diseño y contenido del *póster ABP*. | Ninguno. |
+
+
+### *Sprint Daily Standup: 06/10/2025*
+
+| Integrante | Lo que hice ayer | Lo que haré hoy | Impedimentos |
+| :--- | :--- | :--- | :--- |
+| *Aylen* | Finalicé la *colocación de servicios en la tienda* (US02-TK38) y revisé los issues de *footer* pendientes (US02-TK26). | Comenzar con la *gestión y cierre de issues* menores restantes. | Ninguno. |
+| *Brenda* | Terminé la *agregación de servicios en la tienda* y entregué la primera versión del *documento ABP. | Realizar **arreglos generales* y una revisión final de la página. | Ninguno. |
+| *Tomás* | Terminé mi *entrada en blog* y la publiqué. | Asistir en la revisión de estilos y *corrección de *issues. | Ninguno. |
+| *Mike* | Finalicé la *modificación de la estructura del menú* (US02-TK22) y agregué *C# como página* individual. | Revisión general de la tienda y sus accesos. | Ninguno. |
+| *Virginia* | Avancé significativamente en el *póster ABP. | Finalizar el **video de respaldo del sitio* (Virginia). | Ninguno. |
