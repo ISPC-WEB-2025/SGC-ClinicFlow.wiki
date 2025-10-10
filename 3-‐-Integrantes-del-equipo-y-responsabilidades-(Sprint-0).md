@@ -15,7 +15,9 @@
   - Detallar las responsabilidades de cada miembro del equipo.
   - Instalar la última versión de WordPress en local con XAMPP.
   - Crear un sitio con WordPress y probar la instalación de algún tema.
-
+  - Realizar commit al readme.md y actualizar la rama main con los ultimos cambios de develop.
+  - Creacion del formulario de contacto.
+  - Ajustes generales de la web.
 
 #### **Brenda Soledad Pogliano**:
   - Detallar la estructura del sitio y el plan de menú.
