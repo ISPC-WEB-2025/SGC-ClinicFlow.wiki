@@ -58,7 +58,13 @@ Todos:
 
 *Rango del Sprint 2:* 26/09/2025 – 09/10/2025
 
-*Objetivo del Sprint 2:* *Completar la estructura de navegación, estabilizar la apariencia (Header/Footer/Estilos) y *generar el contenido base* requerido (Blog, CVs y Páginas de Tecnologías) para la entrega final.
+Objetivo del Sprint 2: Completar la estructura de navegación y estabilizar la apariencia (Header/Footer/Estilos) mientras se genera el contenido técnico principal, incluyendo:
+
+- Implementación completa de la sección Tecnologías (páginas y submenús) detallando las tecnologías conocidas.
+- Creación y publicación de al menos 3 entradas de blog en la categoría "Experiencia" (sobre experiencia laboral o proyectos).
+- Implementación de un sistema de etiquetado (tags), creando etiquetas para cada tecnología y asignándolas a las entradas de blog correspondientes.
+- Integración de una tienda WooCommerce con 3 productos/servicios.
+- Iniciación y avance del Documento final de la Estructura del Proyecto ABP y el poster, asegurando que ambos se encuentren linkeados en la Wiki del repositorio SGC.
 
 ## *🎯 Planificación del Sprint 2 (26/09/2025)*
 
