@@ -136,3 +136,14 @@ El equipo presenta el progreso del Sprint 2, que logró el objetivo de estabiliz
     * *Creación de Páginas Individuales de Tecnologías* y *C#* (*Aylen, Mike*).
     * *Modificación de la estructura del Menú* para agrupar tecnologías (*Mike*).
     * *Edición final de la Página Principal de Tecnologías* (*Virginia*).
+
+* Documentación Final:
+    * Creación del Documento ABP (Brenda) y **Póster ABP (Virginia).
+    * Grabación del Video de Respaldo del Sitio (Virginia).
+
+#### 🛠 Pendientes para la Próxima Etapa (Cierre)
+
+* Revisión final de accesibilidad de colores (US02-TK64).
+* Revisión Final del Sitio (US02-TK13) para cumplimiento de todas las consignas.
+* Documentación de la Wiki y el README (tarea del equipo en general).
+* Corrección de los CVs faltantes (US02-TK55, US02-TK58).
