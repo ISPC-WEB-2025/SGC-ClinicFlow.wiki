@@ -89,7 +89,7 @@ Todos:
 | *Virginia* | Inicié la *edición final de la página principal de Tecnologías* y su estructura (US02-TK49). | Redactar mi *entrada de blog* (US02-TK31). | Ninguno. |
 
 
-#### *Sprint Daily Standup: 02/10/2025*
+### *Sprint Daily Standup: 02/10/2025*
 
 | Integrante | Lo que hice ayer | Lo que haré hoy | Impedimentos |
 | :--- | :--- | :--- | :--- |
