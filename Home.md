@@ -11,8 +11,7 @@ De acuerdo a lo explicado en clases, luego, orientamos el proyecto al desarrollo
 
 Información actualizada y ampliada de la Historia del proyecto en la sección [Documentación](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/Documentacion)
 
-Link al ABP: https://docs.google.com/document/d/1hi1aEdXUzz-IsfW2r2ygOl2CciJESReM/edit?usp=drive_link&ouid=117687819884921808242&rtpof=true&sd=true
-
+Link al ABP: [ABP](https://docs.google.com/document/d/1hi1aEdXUzz-IsfW2r2ygOl2CciJESReM/edit?usp=drive_link&ouid=117687819884921808242&rtpof=true&sd=true)
 ## En esta Wiki iremos dejando registro de:
 
 - [Documentación](Documentación)
