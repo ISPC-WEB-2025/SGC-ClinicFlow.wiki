@@ -87,3 +87,14 @@ Todos:
 | *Tomás* | Inicié la corrección de la *fuente* (FontForms) para asegurar la consistencia visual. | Trabajar en la corrección de mi propio *currículum* y los accesos (US02-TK61). | Ninguno. |
 | *Mike* | Investigando la instalación y configuración de *WooCommerce* (US02-TK37) para simular la tienda. | Realizar la *creación de la tienda* y añadir el servicio inicial. | Dificultad para encontrar un plugin de tienda ligero y funcional. |
 | *Virginia* | Inicié la *edición final de la página principal de Tecnologías* y su estructura (US02-TK49). | Redactar mi *entrada de blog* (US02-TK31). | Ninguno. |
+
+
+#### *Sprint Daily Standup: 02/10/2025*
+
+| Integrante | Lo que hice ayer | Lo que haré hoy | Impedimentos |
+| :--- | :--- | :--- | :--- |
+| *Aylen* | Terminé la *creación de las páginas de tecnologías* y creé la *categoría del blog* (US02-TK30). | Trabajar en la *colocación de servicios en la tienda* una vez que Mike la configure. | Ninguno. |
+| *Brenda* | Avancé en los *estilos generales* y finalicé la *entrada de blog* propia. | Ayudar a Mike con la *agregación de servicios en la tienda* (US02-TK38). | Ninguno. |
+| *Tomás* | Terminé la *corrección de la fuente* y corregí mi *currículum propio* (US02-TK55/TK61). | Redactar mi *entrada en el blog* (Tomás). | Ninguno. |
+| *Mike* | Completé la *creación de la tienda* WooCommerce base (US02-TK37). | Iniciar la *modificación de la estructura del menú* para agrupar las tecnologías (US02-TK22). | Necesito el texto de las páginas de tecnologías de Aylen para estructurar bien el menú. |
+| *Virginia* | Finalicé mi *entrada de blog* y la publiqué. | Iniciar el diseño y contenido del *póster ABP*. | Ninguno. |
