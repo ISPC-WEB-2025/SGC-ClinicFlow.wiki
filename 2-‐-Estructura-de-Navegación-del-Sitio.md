@@ -71,7 +71,7 @@ Se realizaron modificaciones en el menú principal del sitio, incluyendo la tien
 * Inicio
 * Presentación
 * Integrantes
-* Tienda
+* **Tienda**
 * Tecnologías
 * Experiencia laboral
 * Contacto
