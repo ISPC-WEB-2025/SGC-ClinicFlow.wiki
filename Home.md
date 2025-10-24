@@ -7,7 +7,7 @@ En base a la consigna provista por la materia, orientamos el Sprint 0 al desarro
 ## Historia del proyecto
 
 Inicialmente planteamos el proyecto orientado a una "Tienda Comercial Profesional". 
-De acuerdo a lo explicado en clases, luego, orientamos el proyecto al desarrollo de una Landing Page profesional que busca reflejar la identidad de ClinicFlow como empresa digital, una presentación de sus integrantes y además tener un apartado dedicado a la comercialización de los planos y diagramas de la aplicación original.
+De acuerdo a lo explicado en clases, luego, orientamos el proyecto al desarrollo de una Landing Page profesional que busca reflejar la identidad de ClinicFlow como empresa digital, una presentación de sus integrantes y además tener un apartado dedicado a la comercialización de los planes y diagramas de la aplicación original.
 
 Información actualizada y ampliada de la Historia del proyecto en la sección [Documentación](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/Documentacion)
 
