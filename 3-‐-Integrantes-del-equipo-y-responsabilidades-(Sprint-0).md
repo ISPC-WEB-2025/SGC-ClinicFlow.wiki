@@ -25,7 +25,7 @@
   - Crear un sitio con WordPress y probar la instalación de algún tema.
 
 #### **Aylén Carolina Bartolino Luna**:
-  - Creación del sitio de WordPress(ponerle título, subtítulo, crear administrador y contraseña segura, anotarla en un documento y compartirla con les integrantes del equipo y con el correo institucional).
+  - Creación del sitio de WordPress (ponerle título, subtítulo, crear administrador y contraseña segura, anotarla en un documento y compartirla con les integrantes del equipo y con el correo institucional).
   - Instalar la última versión de WordPress en local con XAMPP.
   - Probar la instalación de algún tema de Wordpress en el sitio creado.
    
