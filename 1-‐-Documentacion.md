@@ -31,6 +31,7 @@ La arquitectura del sitio web se diseñó para ser intuitiva y estructurada, ref
 * **Inicio:** La página de inicio, que actúa como portada y contiene un resumen del equipo y los servicios.
 * **Presentación:** Una página dedicada a la Misión y la Visión de la empresa.
 * **Integrantes:** Muestra los perfiles de los miembros del equipo, sirviendo como un índice para los currículums individuales.
+* **Tienda:** Página en la que se presentan los planes que comercializamos como empresa.
 * **Experiencia Laboral y Tecnologías:** Secciones del portafolio del equipo.
 * **Contacto:** Incluye un formulario de contacto y otros medios para la comunicación.
 
