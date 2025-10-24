@@ -38,45 +38,46 @@ La arquitectura del sitio web se diseñó para ser intuitiva y estructurada, ref
 La estructura final de la página web es un resultado directo de un enfoque híbrido en el diseño del contenido. Las capturas de pantalla del proyecto muestran una dualidad: la página de inicio presenta la identidad corporativa de "ClinicFlow", mientras que las páginas individuales de los miembros funcionan como portafolios personales. Esta configuración no fue un error de diseño, sino una solución elegante que permitió al equipo cumplir con ambos requisitos del proyecto. La página principal sirve como una landing page que introduce la empresa y sus servicios, mientras que el menú Integrantes enlaza a los CVs individuales, permitiendo a cada desarrollador exhibir sus habilidades y experiencia de forma detallada. Esta aproximación demuestra una comprensión de las necesidades del proyecto, al tiempo que facilita a los miembros del equipo la creación de sus propios espacios de presentación individual.
 
 
-Capturas de pantalla > **Sección INICIO**
+### Capturas de pantalla > **Sección INICIO**
 
 ![1](https://github.com/user-attachments/assets/de85c889-63d9-476a-8e9c-459fb33a217e)
 ![1a](https://github.com/user-attachments/assets/a2be06fd-10f6-4167-b32f-3de2ebd8fea5)
 
-Capturas de pantalla > **Sección PRESENTACIÓN**
+### Capturas de pantalla > **Sección PRESENTACIÓN**
 
-![2](https://github.com/user-attachments/assets/03eaca56-8a68-46b5-b9c8-65e85e326d54)
-![2A](https://github.com/user-attachments/assets/0fb23321-4202-4b9d-b0d1-095d2331d107)
+![2](https://github.com/user-attachments/assets/03ca20ee-635a-45a0-b577-b57872342d0a)
+![2A](https://github.com/user-attachments/assets/061bd213-6ff6-4223-a22e-2952b96dee50)
 
-Captura de pantalla > **Sección INTEGRANTES**
+### Captura de pantalla > **Sección INTEGRANTES**
 
-![3](https://github.com/user-attachments/assets/e542b007-2872-4e2a-bfb6-03441239b578)
+![3](https://github.com/user-attachments/assets/4b8cd2f7-5327-43e7-ada6-ad1fff2d11c1)
+![3a](https://github.com/user-attachments/assets/ee2b7e7f-6915-4a87-84df-853ddb09bd96)
 
-Captura de pantalla > **Sección TIENDA**
+### Captura de pantalla > **Sección TIENDA**
 
 ![4](https://github.com/user-attachments/assets/7c7f8e6b-5a0c-4507-a30e-440f2da971fb)
 
-Capturas de pantalla > **Sección EXPERIENCIA LABORAL**
+### Capturas de pantalla > **Sección EXPERIENCIA LABORAL**
 
-![5](https://github.com/user-attachments/assets/87eaf846-4607-4cd8-b8a4-5d6f438c4f3a)
+![5](https://github.com/user-attachments/assets/19391e77-3a3b-4845-bb9d-8e24eb92334c)
 
-Captura de pantalla > **Sección TECNOLOGÍAS**
+### Captura de pantalla > **Sección TECNOLOGÍAS**
 
 ![6](https://github.com/user-attachments/assets/0625d5ca-8d8d-422c-ad93-6ab01d9981f3)
 
-Captura de pantalla > **Sección CONTACTO**
+### Captura de pantalla > **Sección CONTACTO**
 
 ![7](https://github.com/user-attachments/assets/eb59ff89-3fb5-4db5-89ee-e4408e5937e5)
 
-**Header**:
+### **Header**:
 
 ![header](https://github.com/user-attachments/assets/5627d055-1181-4ede-ad6a-18efca5bf0e1)
 
-**Footer inicial**:
+### **Footer inicial**:
 
 <img width="1883" height="374" alt="image" src="https://github.com/user-attachments/assets/677cf308-906f-4a31-b26b-166268ab1f73" />
 
-**Reversión del footer**:
+### **Reversión del footer**:
 
 ![8](https://github.com/user-attachments/assets/9e69047c-ddb2-48fc-a3d5-6a30d3e18801)
 
