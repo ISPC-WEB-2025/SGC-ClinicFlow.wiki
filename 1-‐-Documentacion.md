@@ -28,7 +28,7 @@ La formulación de estos enunciados estratégicos fue una decisión crucial para
 
 La arquitectura del sitio web se diseñó para ser intuitiva y estructurada, reflejando las secciones de una empresa de desarrollo de software. El menú de navegación se compuso de las siguientes páginas principales, cada una con un propósito específico:
 
-* **Home:** La página de inicio, que actúa como portada y contiene un resumen del equipo y los servicios.
+* **Inicio:** La página de inicio, que actúa como portada y contiene un resumen del equipo y los servicios.
 * **Presentación:** Una página dedicada a la Misión y la Visión de la empresa.
 * **Integrantes:** Muestra los perfiles de los miembros del equipo, sirviendo como un índice para los currículums individuales.
 * **Experiencia Laboral y Tecnologías:** Secciones del portafolio del equipo.
