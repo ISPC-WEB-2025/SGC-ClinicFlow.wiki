@@ -37,10 +37,7 @@ La arquitectura del sitio web se diseñó para ser intuitiva y estructurada, ref
 
 La estructura final de la página web es un resultado directo de un enfoque híbrido en el diseño del contenido. Las capturas de pantalla del proyecto muestran una dualidad: la página de inicio presenta la identidad corporativa de "ClinicFlow", mientras que las páginas individuales de los miembros funcionan como portafolios personales. Esta configuración no fue un error de diseño, sino una solución elegante que permitió al equipo cumplir con ambos requisitos del proyecto. La página principal sirve como una landing page que introduce la empresa y sus servicios, mientras que el menú Integrantes enlaza a los CVs individuales, permitiendo a cada desarrollador exhibir sus habilidades y experiencia de forma detallada. Esta aproximación demuestra una comprensión de las necesidades del proyecto, al tiempo que facilita a los miembros del equipo la creación de sus propios espacios de presentación individual.
 
-<img width="1387" height="863" alt="image" src="https://github.com/user-attachments/assets/818d1e5e-5917-44aa-aac7-de9e857dc3b2" />
-<img width="1359" height="871" alt="image" src="https://github.com/user-attachments/assets/af220d72-2ba4-49b0-9340-5a73a670de27" />
-<img width="1210" height="712" alt="image" src="https://github.com/user-attachments/assets/a3750030-d5c3-4e7d-b237-7f6038c5f83e" />
-<img width="1246" height="891" alt="image" src="https://github.com/user-attachments/assets/350fc503-8cec-4f31-b41a-0dca7622870c" />
+
 <img width="1883" height="374" alt="image" src="https://github.com/user-attachments/assets/677cf308-906f-4a31-b26b-166268ab1f73" />
 
 # Gestión de Proyectos y Dinámica del Equipo
