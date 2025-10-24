@@ -35,7 +35,7 @@ Se propone el siguiente diseño detallado del plan de menú y contenido por pág
 - Filosofía de trabajo: Nuestros valores, nuestra metodología de desarrollo y lo que nos diferencia de otros equipos.
 - Nuestros servicios: Detalle de los servicios que ofrecemos.
 
-#### Integrante
+#### Integrantes
 
 - Perfiles de cada miembro: incluyendo una foto profesional, nombre y cargo, breve biografía destacando habilidades, experiencias y roles, enlaces a perfiles de Linkedin, GitHub u otros.
 
