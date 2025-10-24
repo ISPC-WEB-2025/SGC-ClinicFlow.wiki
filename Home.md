@@ -20,9 +20,8 @@ Link al Video: [Video](https://youtu.be/XuBFFG4MWjY)
 
 ## En esta Wiki iremos dejando registro de:
 
-- [Documentación](Documentación)
 - [Documentación](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/1-%E2%80%90-Documentacion)
-- [Estructura de Navegación del Sitio](Estructura-de-Navegación-del-Sitio) 
-- [Integrantes del Equipo y Responsabilidades](Integrantes-del-Equipo-y-Responsabilidades)
-- [Configuración del entorno (capturas de pantalla)](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/Configuraci%C3%B3n-del-entorno-(capturas-de-pantalla))
-- [Ceremonias Scrum](Registro-de-Ceremonias)
+- [Estructura de Navegación del Sitio](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/2-%E2%80%90-Estructura-de-Navegaci%C3%B3n-del-Sitio) 
+- [Integrantes del Equipo y Responsabilidades](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/3-%E2%80%90-Integrantes-del-equipo-y-responsabilidades-(Sprint-0))
+- [Configuración del entorno (capturas de pantalla)](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/4-%E2%80%90-Configuraci%C3%B3n-del-entorno-(capturas-de-pantalla))
+- [Ceremonias Scrum](https://github.com/ISPC-WEB-2025/SGC-ClinicFlow/wiki/5-%E2%80%90-Registro-de-Ceremonias)
